@@ -1,0 +1,24 @@
+PORTFOLIO IMAGE CREDITS
+
+brain.webp — Cortical surface illustration
+A custom stipple rendering of BodyParts3D anatomical atlas geometry. BodyParts3D, (c) The Database Center for Life Science licensed under CC Attribution-Share Alike 2.1 Japan. Meshes adapted by brainlocation; cortical, cerebellar and brainstem structures were selected, projected and shaded for this rendering. This derived illustration is available under the same CC BY-SA 2.1 Japan license.
+Model and adaptations: https://brainlocation.com/credits/
+BodyParts3D: https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html
+License: https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en
+
+mri.webp — Three views of a reference brain
+Axial, sagittal and coronal slices of the ICBM 2009a nonlinear symmetric T1-weighted group-average brain template, distributed in converted NIfTI form by Nilearn. The slices were cropped, toned and laid out for this illustration. Reference anatomy, independent of the portfolio author's MRI study.
+Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University.
+Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided "as is" without express or implied warranty.
+The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.
+Atlas, license, and article references: https://www.mcgill.ca/bic/icbm152-152-nonlinear-atlases-version-2009
+Converted template: https://github.com/nilearn/nilearn/tree/main/nilearn/datasets/data
+
+pulse.webp — Synthetic photoplethysmogram illustration. Original procedural artwork. The trace was generated to illustrate pulse morphology.
+
+boost.webp — Toroidal inductor illustration. Original 3D rendering of a ferrite core, winding, and circuit-board components.
+
+Interactive reference anatomy: see atlas/atlas-CREDITS.txt for the MNI152 source and license, and atlas/atlas.json for coordinates and orientation.
+Portrait: public GitHub profile image of Sourav Dey, https://github.com/SouravDey1.
+
+inverter-scope.webp — Hardware oscilloscope photograph from the AUST EEE 4228 group project report, Figure 4, page 7. Reproduced as a display crop. Sourav Dey was a member of the five-person project team.

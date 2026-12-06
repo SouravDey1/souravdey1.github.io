@@ -1,0 +1,1 @@
+Sourav Dey, Nushrat Jahan Mim, Farzana Faria, Faisal Farhan, and Md Shaikh Abrar Kabir. “Benchmarking CNN and Vision Transformer Architectures for Four-Class Brain Tumor Classification on the PMRAM Bangladeshi MRI Dataset.” Presented at the 2026 IEEE International Conference on Optics, Machine Learning and Emerging Technology (OMLET), Nairobi, Kenya, 29–31 October 2026.

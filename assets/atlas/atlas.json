@@ -1,0 +1,288 @@
+{
+  "reference": "ICBM 2009a nonlinear symmetric T1-weighted template (MNI152), McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University",
+  "reference_type": "population-average anatomical atlas, independent of the portfolio research dataset",
+  "source_url": "https://www.mcgill.ca/bic/icbm152-152-nonlinear-atlases-version-2009",
+  "converted_volume": "https://raw.githubusercontent.com/nilearn/nilearn/main/nilearn/datasets/data/mni_icbm152_t1_tal_nlin_sym_09a_converted.nii.gz",
+  "source_file_sha256": "421a10e872fd6cadae7f61d358dffbcc1795a497d61ee76c5dda2503e1a1e9e6",
+  "voxel_size_mm": [
+    1,
+    1,
+    1
+  ],
+  "voxel_shape": [
+    197,
+    233,
+    189
+  ],
+  "affine_RAS_plus": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -98.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -134.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -72.0
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "pixel_dimensions": [
+    512,
+    512
+  ],
+  "field_of_view_mm": [
+    198,
+    198
+  ],
+  "default_index": 5,
+  "display": "Three orthogonal sections, each sampled from a single voxel plane of the unscaled source in RAS+ world coordinates. 2-D cubic in-plane resampling, mild unsharp mask at 1 mm, fixed monotonic contrast window and warm grayscale. The 198 mm viewport stays fixed as a plane changes.",
+  "positions_order": "Increasing MNI world coordinate along the axis of the selected plane. Indices are zero based.",
+  "credits_file": "atlas-CREDITS.txt",
+  "planes": {
+    "axial": {
+      "axis": "z",
+      "screen": {
+        "left": "anatomical left",
+        "right": "anatomical right",
+        "top": "anterior",
+        "bottom": "posterior"
+      },
+      "views": [
+        {
+          "index": 0,
+          "voxel_index": 54,
+          "mni_mm": -18,
+          "file": "axial-00.webp"
+        },
+        {
+          "index": 1,
+          "voxel_index": 62,
+          "mni_mm": -10,
+          "file": "axial-01.webp"
+        },
+        {
+          "index": 2,
+          "voxel_index": 70,
+          "mni_mm": -2,
+          "file": "axial-02.webp"
+        },
+        {
+          "index": 3,
+          "voxel_index": 78,
+          "mni_mm": 6,
+          "file": "axial-03.webp"
+        },
+        {
+          "index": 4,
+          "voxel_index": 86,
+          "mni_mm": 14,
+          "file": "axial-04.webp"
+        },
+        {
+          "index": 5,
+          "voxel_index": 94,
+          "mni_mm": 22,
+          "file": "axial-05.webp"
+        },
+        {
+          "index": 6,
+          "voxel_index": 102,
+          "mni_mm": 30,
+          "file": "axial-06.webp"
+        },
+        {
+          "index": 7,
+          "voxel_index": 110,
+          "mni_mm": 38,
+          "file": "axial-07.webp"
+        },
+        {
+          "index": 8,
+          "voxel_index": 118,
+          "mni_mm": 46,
+          "file": "axial-08.webp"
+        },
+        {
+          "index": 9,
+          "voxel_index": 126,
+          "mni_mm": 54,
+          "file": "axial-09.webp"
+        },
+        {
+          "index": 10,
+          "voxel_index": 134,
+          "mni_mm": 62,
+          "file": "axial-10.webp"
+        }
+      ]
+    },
+    "coronal": {
+      "axis": "y",
+      "screen": {
+        "left": "anatomical left",
+        "right": "anatomical right",
+        "top": "superior",
+        "bottom": "inferior"
+      },
+      "views": [
+        {
+          "index": 0,
+          "voxel_index": 66,
+          "mni_mm": -68,
+          "file": "coronal-00.webp"
+        },
+        {
+          "index": 1,
+          "voxel_index": 76,
+          "mni_mm": -58,
+          "file": "coronal-01.webp"
+        },
+        {
+          "index": 2,
+          "voxel_index": 86,
+          "mni_mm": -48,
+          "file": "coronal-02.webp"
+        },
+        {
+          "index": 3,
+          "voxel_index": 96,
+          "mni_mm": -38,
+          "file": "coronal-03.webp"
+        },
+        {
+          "index": 4,
+          "voxel_index": 106,
+          "mni_mm": -28,
+          "file": "coronal-04.webp"
+        },
+        {
+          "index": 5,
+          "voxel_index": 116,
+          "mni_mm": -18,
+          "file": "coronal-05.webp"
+        },
+        {
+          "index": 6,
+          "voxel_index": 126,
+          "mni_mm": -8,
+          "file": "coronal-06.webp"
+        },
+        {
+          "index": 7,
+          "voxel_index": 136,
+          "mni_mm": 2,
+          "file": "coronal-07.webp"
+        },
+        {
+          "index": 8,
+          "voxel_index": 146,
+          "mni_mm": 12,
+          "file": "coronal-08.webp"
+        },
+        {
+          "index": 9,
+          "voxel_index": 156,
+          "mni_mm": 22,
+          "file": "coronal-09.webp"
+        },
+        {
+          "index": 10,
+          "voxel_index": 166,
+          "mni_mm": 32,
+          "file": "coronal-10.webp"
+        }
+      ]
+    },
+    "sagittal": {
+      "axis": "x",
+      "screen": {
+        "left": "anterior",
+        "right": "posterior",
+        "top": "superior",
+        "bottom": "inferior"
+      },
+      "views": [
+        {
+          "index": 0,
+          "voxel_index": 51,
+          "mni_mm": -47,
+          "file": "sagittal-00.webp"
+        },
+        {
+          "index": 1,
+          "voxel_index": 61,
+          "mni_mm": -37,
+          "file": "sagittal-01.webp"
+        },
+        {
+          "index": 2,
+          "voxel_index": 71,
+          "mni_mm": -27,
+          "file": "sagittal-02.webp"
+        },
+        {
+          "index": 3,
+          "voxel_index": 81,
+          "mni_mm": -17,
+          "file": "sagittal-03.webp"
+        },
+        {
+          "index": 4,
+          "voxel_index": 91,
+          "mni_mm": -7,
+          "file": "sagittal-04.webp"
+        },
+        {
+          "index": 5,
+          "voxel_index": 101,
+          "mni_mm": 3,
+          "file": "sagittal-05.webp"
+        },
+        {
+          "index": 6,
+          "voxel_index": 111,
+          "mni_mm": 13,
+          "file": "sagittal-06.webp"
+        },
+        {
+          "index": 7,
+          "voxel_index": 121,
+          "mni_mm": 23,
+          "file": "sagittal-07.webp"
+        },
+        {
+          "index": 8,
+          "voxel_index": 131,
+          "mni_mm": 33,
+          "file": "sagittal-08.webp"
+        },
+        {
+          "index": 9,
+          "voxel_index": 141,
+          "mni_mm": 43,
+          "file": "sagittal-09.webp"
+        },
+        {
+          "index": 10,
+          "voxel_index": 151,
+          "mni_mm": 53,
+          "file": "sagittal-10.webp"
+        }
+      ]
+    }
+  }
+}

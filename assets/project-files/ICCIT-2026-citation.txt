@@ -1,0 +1,1 @@
+Sourav Dey, Dibakar Roy, Nushrat Jahan Mim, Faisal Farhan, and Farhan Zawad Hridoy. “Beyond Accuracy: A Leakage-Safe and Anatomy-Aware Evaluation of Gastrointestinal Endoscopy Classification.” Accepted for the 2026 29th International Conference on Computer and Information Technology (ICCIT), Cox’s Bazar, Bangladesh, 18–20 December 2026.

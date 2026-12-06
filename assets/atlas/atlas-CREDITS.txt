@@ -1,0 +1,14 @@
+Interactive MRI reference atlas
+
+Source: ICBM 2009a nonlinear symmetric T1-weighted population-average brain template (MNI152).
+Atlas, research references, and redistribution terms: https://www.mcgill.ca/bic/icbm152-152-nonlinear-atlases-version-2009
+Converted template distributed by Nilearn: https://github.com/nilearn/nilearn/tree/main/nilearn/datasets/data
+Volume: mni_icbm152_t1_tal_nlin_sym_09a_converted.nii.gz
+
+Thirty-three images are true orthogonal sections from the reference volume, rendered with a fixed field of view, gentle edge enhancement, and a warm grayscale window. Their atlas positions and screen orientations are documented in atlas.json.
+
+Source copyright and license
+
+Copyright (C) 1993–2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University. Permission to use, copy, modify, and distribute this software and its documentation for any purpose and without fee is hereby granted, provided that the above copyright notice appear in all copies. The authors and McGill University make no representations about the suitability of this software for any purpose. It is provided “as is” without express or implied warranty.
+
+The authors are not responsible for any data loss, equipment damage, property loss, or injury to subjects or patients resulting from the use or misuse of this software package.

@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f4">
+  <title>Work archive | Sourav Dey</title>
+  <meta name="description" content="Sourav Dey’s research, engineering projects, software, coursework and professional activities at AUST.">
+  <meta property="og:title" content="Work archive | Sourav Dey">
+  <meta property="og:description" content="Sourav Dey’s research, engineering projects, software, coursework and professional activities at AUST.">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../archive.css">
+  <script src="../site.js" defer></script>
+  <script src="../archive.js" defer></script>
+</head>
+<body id="top"><a class="skip" href="#main">Skip to content</a><header class="header"><div class="container mast"><a class="identity" href="../index.html" aria-label="Sourav Dey homepage"><span class="sig">sd<span>.</span></span><span>Sourav Dey</span></a><nav id="mainnav" aria-label="Primary"><a href="archive.html" aria-current="page">Work archive</a><a href="../index.html#research">Research</a><a href="../index.html#profile">Profile</a><a href="../index.html#contact">Contact</a></nav><a class="navcv" href="../assets/Sourav-Dey-CV.pdf" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11m-4-4 4 4 4-4M4 15v5h16v-5"/></svg> Download CV</a><button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="mainnav" aria-label="Open navigation"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 16h18"/></svg></button></div></header>
+
+<main id="main">
+  <div class="archive-head"><div class="container">
+    <p class="eyebrow"><i aria-hidden="true"></i>Research &amp; engineering</p>
+    <h1>Work <em>archive.</em></h1>
+    <p class="case-deck">My research, designs and coursework at AUST, alongside the code I share on GitHub. The entries describe my role and link to case studies or code where available.</p>
+  </div></div>
+  <div class="container archive-layout">
+    <aside class="archive-aside">
+      <h2>Browse by subject</h2><nav aria-label="Work subjects">
+        <a href="#research">Medical AI &amp; biomedical instrumentation</a>
+        <a href="#power">Power, control &amp; buildings</a>
+        <a href="#electronics">Embedded systems, VLSI &amp; electronics</a>
+        <a href="#signals">Signal processing &amp; communications</a>
+        <a href="#software">Programming &amp; machine learning</a>
+        <a href="#experience">Training &amp; activities</a>
+      </nav><p id="no-subjects" hidden>No matching subjects</p></aside>
+    <div class="archive-results">
+      <div class="archive-search jsc" role="search" aria-label="Work archive">
+        <label for="work-search">Search the archive
+          <input id="work-search" type="search" placeholder="Try MATLAB, MRI or C++" autocomplete="off">
+        </label>
+        <button type="button" id="clear-search">Clear</button>
+        <p class="meta" aria-live="polite" role="status" id="work-count"></p>
+      </div>
+      <p id="no-matches" class="no-match" hidden>No entries match your search. Try a tool, project title or subject.</p>
+      <section class="archive-group" id="research" aria-labelledby="subject-research">
+        <h2 id="subject-research">Medical AI &amp; biomedical instrumentation</h2>
+        <article class="archive-entry" id="brain-mri">
+          <p class="kind">IEEE OMLET 2026 · Presented · First author</p>
+          <h3>Brain tumor classification on Bangladeshi MRI</h3>
+          <p class="summary">I presented our four-class PMRAM benchmark comparing seven convolutional networks and four vision transformer variants. Team AXON also prepared a Research Odyssey 2.0 poster on this work.</p>
+          <a class="work-detail" href="brain-mri.html">Read the MRI case study</a>
+        </article>
+        <article class="archive-entry" id="endoscopy">
+          <p class="kind">IEEE ICCIT 2026 · Accepted · First author</p>
+          <h3>Leakage and anatomy in endoscopy classification</h3>
+          <p class="summary">Our GastroEndoNet experiments tested how much a classifier benefits from seeing transformed relatives of its test images, and whether disease features transfer across anatomical regions.</p>
+          <a class="work-detail" href="../index.html#iccit">Paper details and citation</a>
+        </article>
+        <article class="archive-entry" id="grouped-mri">
+          <p class="kind">Ongoing research · PyTorch</p>
+          <h3>Source-image grouping for brain MRI evaluation</h3>
+          <p class="summary">In follow-up experiments, I keep augmented variants of each source image together during cross-validation. This tests performance on unseen source images. Patient-level separation would require patient identifiers.</p>
+        </article>
+        <article class="archive-entry" id="dentiro">
+          <p class="kind">Working manuscript</p>
+          <h3>DentIRO dental image domain adaptation</h3>
+          <p class="summary">I am studying how a classifier trained on one collection of dental images performs on another, including a comparison with domain-adversarial training.</p>
+        </article>
+        <article class="archive-entry" id="pulse">
+          <p class="kind">Team biomedical lab · Embedded implementation</p>
+          <h3>Fingertip PPG acquisition and analysis</h3>
+          <p class="summary">Our group report describes a MAX30100 setup for cardiovascular and respiratory signal analysis. My MAX30102 firmware and MATLAB recorder capture timestamped red and infrared samples for this work.</p>
+          <a class="work-detail" href="optical-pulse.html">Inspect firmware and recorder</a>
+        </article>
+        <article class="archive-entry" id="eog">
+          <p class="kind">Individual circuit simulation · LTspice</p>
+          <h3>Wearable eye-movement sensing</h3>
+          <p class="summary">I modeled an electrooculography (EOG) front end and used a synthetic eye-movement signal to examine how differential amplification and filtering shape the output.</p>
+        </article>
+      </section>
+      <section class="archive-group" id="power" aria-labelledby="subject-power">
+        <h2 id="subject-power">Power, control &amp; buildings</h2>
+        <article class="archive-entry" id="inverter">
+          <p class="kind">Team hardware project · Power electronics</p>
+          <h3>Three-level H-bridge inverter</h3>
+          <p class="summary">We drove a MOSFET bridge with an Arduino and checked the load waveform on an oscilloscope. Its measured frequency was 49.30 Hz for a 50 Hz target.</p>
+          <a class="work-detail" href="three-level-inverter.html">View the oscilloscope trace</a>
+        </article>
+        <article class="archive-entry" id="boost">
+          <p class="kind">Simulation · Arduino and Proteus</p>
+          <h3>5 V to 12 V boost converter</h3>
+          <p class="summary">I varied the PWM duty cycle in a simulated boost converter and used voltage sensing and an LCD to track the input and output.</p>
+          <a class="work-detail" href="boost-converter.html">Explore the converter</a>
+        </article>
+        <article class="archive-entry" id="voltage-protection">
+          <p class="kind">Team hardware project · Power systems</p>
+          <h3>Under- and overvoltage protection</h3>
+          <p class="summary">We combined voltage comparators, an NE555 delay and a relay so a load could disconnect outside the permitted voltage range and reconnect after recovery.</p>
+        </article>
+        <article class="archive-entry" id="seven-bus">
+          <p class="kind">PowerWorld Simulator · Individual report</p>
+          <h3>Seven-bus power system and fault analysis</h3>
+          <p class="summary">I modeled a seven-bus network and examined load flow, line-to-line bus faults and double-line-to-ground faults along a transmission line.</p>
+        </article>
+        <article class="archive-entry" id="load-flow">
+          <p class="kind">Team software project · MATLAB</p>
+          <h3>Gauss–Seidel load-flow solver</h3>
+          <p class="summary">We constructed the bus admittance matrix and iteratively solved for bus voltages, accounting for the different quantities specified at slack, PV and PQ buses.</p>
+        </article>
+        <article class="archive-entry" id="autopilot">
+          <p class="kind">Team control simulation · MATLAB and Simulink</p>
+          <h3>Aircraft autopilot pitch control</h3>
+          <p class="summary">We modeled the aircraft’s pitch response and assessed how PID compensation changed the transient response and stability.</p>
+        </article>
+        <article class="archive-entry" id="motor">
+          <p class="kind">Team electrical machines lab</p>
+          <h3>Synchronous motor efficiency</h3>
+          <p class="summary">We loaded a synchronous motor using a coupled generator, recorded the operating measurements and calculated motor efficiency.</p>
+        </article>
+        <article class="archive-entry" id="power-factor">
+          <p class="kind">Team lab analysis · MATLAB</p>
+          <h3>Power factor versus shunt capacitance</h3>
+          <p class="summary">We plotted measured power factor against shunt capacitance and fitted a curve to examine how compensation changed the supply-side power factor.</p>
+        </article>
+        <article class="archive-entry" id="feeder">
+          <p class="kind">Team concept pitch · INDCON 2026</p>
+          <h3>Micro-PMU smart feeder monitoring</h3>
+          <p class="summary">We proposed using synchronized distribution-feeder measurements and a dashboard to flag phase imbalance and unusual demand on Bangladesh’s grid.</p>
+        </article>
+        <article class="archive-entry" id="deicing">
+          <p class="kind">Team technical presentation</p>
+          <h3>Transmission-line icing and semiconductor de-icing</h3>
+          <p class="summary">We reviewed how ice loading affects overhead conductors and how power-electronic de-icing systems can heat a line to remove accumulated ice.</p>
+        </article>
+        <article class="archive-entry" id="wiring">
+          <p class="kind">Collaborative drafting · AutoCAD</p>
+          <h3>Residential electrical wiring plan</h3>
+          <p class="summary">We drafted a residential flat plan and mapped its electrical wiring, using a symbol legend to connect the plan to its circuit elements.</p>
+        </article>
+        <article class="archive-entry" id="building">
+          <p class="kind">Collaborative thermal simulation · DesignBuilder</p>
+          <h3>Residential heating and cooling loads</h3>
+          <p class="summary">We modeled a residential flat and examined heating and cooling loads at two scales, the whole building and an individual bedroom.</p>
+        </article>
+      </section>
+      <section class="archive-group" id="electronics" aria-labelledby="subject-electronics">
+        <h2 id="subject-electronics">Embedded systems, VLSI &amp; electronics</h2>
+        <article class="archive-entry" id="smart-home">
+          <p class="kind">Team prototype · Arduino Uno</p>
+          <h3>Bluetooth home automation</h3>
+          <p class="summary">We used an HC-05 Bluetooth module for manual and voice commands, switched lighting and fan loads, and displayed temperature and humidity from a DHT11 sensor.</p>
+        </article>
+        <article class="archive-entry" id="flip-flops">
+          <p class="kind">Team reproduction study · Cadence Virtuoso</p>
+          <h3>Low-power D flip-flops in 45 nm CMOS</h3>
+          <p class="summary">We reconstructed four published flip-flop designs, including an 18-transistor hybrid master–slave circuit. We compared power, timing and power–delay product under simulation.</p>
+        </article>
+        <article class="archive-entry" id="sram">
+          <p class="kind">Team simulation · Cadence Virtuoso</p>
+          <h3>8T and 10T SRAM cell comparison</h3>
+          <p class="summary">We compared conventional, transmission-gate and compute-in-memory 8T cells with a Schmitt-trigger 10T cell, examining delay and power under common operating conditions.</p>
+        </article>
+        <article class="archive-entry" id="cmos">
+          <p class="kind">Individual VLSI design study · Cadence Spectre</p>
+          <h3>45 nm CMOS inverter topologies</h3>
+          <p class="summary">I compared eleven circuit cases using voltage-transfer characteristics, output logic levels and static and dynamic power.</p>
+        </article>
+        <article class="archive-entry" id="current-series">
+          <p class="kind">Individual electronics lab · PSpice</p>
+          <h3>Current-series feedback amplifier</h3>
+          <p class="summary">I examined how current-series feedback changes the gain, bandwidth and output resistance of a transistor amplifier.</p>
+        </article>
+        <article class="archive-entry" id="voltage-series">
+          <p class="kind">Electronics lab · Circuit analysis</p>
+          <h3>Voltage-series feedback amplifier</h3>
+          <p class="summary">I compared amplifier operation with and without voltage-series feedback and examined its effect on gain.</p>
+        </article>
+        <article class="archive-entry" id="boolean">
+          <p class="kind">Digital logic lab</p>
+          <h3>Boolean minimization with SOP and POS</h3>
+          <p class="summary">I reduced Boolean functions using Karnaugh maps and expressed the results in sum-of-products and product-of-sums forms.</p>
+        </article>
+        <article class="archive-entry" id="multiplexers">
+          <p class="kind">Digital logic lab</p>
+          <h3>Logic functions using multiplexers</h3>
+          <p class="summary">I mapped a four-variable truth table onto multiplexer select and data inputs to implement the target Boolean function.</p>
+        </article>
+      </section>
+      <section class="archive-group" id="signals" aria-labelledby="subject-signals">
+        <h2 id="subject-signals">Signal processing &amp; communications</h2>
+        <article class="archive-entry" id="ofdm">
+          <p class="kind">Communications simulation · MATLAB</p>
+          <h3>An OFDM transmitter and receiver</h3>
+          <p class="summary">I mapped BPSK symbols onto 64 subcarriers, added a 16-sample cyclic prefix and recovered the symbols through the FFT receiver in a basic channel-free simulation.</p>
+        </article>
+        <article class="archive-entry" id="flight">
+          <p class="kind">Individual DSP assignment · MATLAB</p>
+          <h3>Flight signal analysis</h3>
+          <p class="summary">I modeled takeoff and cruise signals, examined their time-varying frequency content with a short-time Fourier transform and fitted an autoregressive model.</p>
+        </article>
+        <article class="archive-entry" id="speech">
+          <p class="kind">Collaborative DSP project · MATLAB</p>
+          <h3>Speech spectral estimation</h3>
+          <p class="summary">We compared Burg, Yule–Walker and Levinson–Durbin spectral estimates on recorded speech to see which frequency features the methods resolve.</p>
+        </article>
+        <article class="archive-entry" id="mimo">
+          <p class="kind">Technical review · Wireless communications</p>
+          <h3>Deep learning for MIMO channel overhead</h3>
+          <p class="summary">I reviewed Lee and Sim’s work on deep learning for channel estimation in spatially correlated MIMO systems and explained how their approach addresses channel-estimation overhead.</p>
+        </article>
+        <article class="archive-entry" id="gsm">
+          <p class="kind">Mobile cellular communication · Presentation</p>
+          <h3>GSM call setup</h3>
+          <p class="summary">I traced how a mobile network establishes a call, from signaling and resource allocation to the traffic connection.</p>
+        </article>
+        <article class="archive-entry" id="handover">
+          <p class="kind">Mobile cellular communication · Presentation</p>
+          <h3>Cellular handover management</h3>
+          <p class="summary">I mapped how a network transfers an active connection between serving cells.</p>
+        </article>
+      </section>
+      <section class="archive-group" id="software" aria-labelledby="subject-software">
+        <h2 id="subject-software">Programming &amp; machine learning</h2>
+        <article class="archive-entry" id="parking">
+          <p class="kind">C++ coursework · File handling</p>
+          <h3>Parking management console</h3>
+          <p class="summary">I built a console program to track vehicle records, calculate parking duration and log charges to a file.</p>
+        </article>
+        <article class="archive-entry" id="patients">
+          <p class="kind">C++ coursework · Object-oriented programming</p>
+          <h3>Patient and procedure records</h3>
+          <p class="summary">I used classes to represent a patient and associated procedures, organizing their details and charges in a console program.</p>
+        </article>
+        <article class="archive-entry" id="hospital">
+          <p class="kind">C++ coursework · Input validation</p>
+          <h3>Hospital billing calculator</h3>
+          <p class="summary">I implemented a console exercise to calculate hospital charges from user-entered billing information.</p>
+        </article>
+        <article class="archive-entry" id="news">
+          <p class="kind">GitHub project · Natural language processing</p>
+          <h3>News article classification</h3>
+          <p class="summary">I represented articles with TF-IDF features and trained a random forest to classify them.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/fake-news-detection-nlp">View repository</a>
+        </article>
+        <article class="archive-entry" id="housing">
+          <p class="kind">GitHub project · Regression</p>
+          <h3>California housing prices</h3>
+          <p class="summary">I compared decision-tree and random-forest regression on the same housing dataset.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/california-housing-random-forest">View repository</a>
+        </article>
+        <article class="archive-entry" id="spending">
+          <p class="kind">GitHub project · Linear regression</p>
+          <h3>E-commerce customer spending</h3>
+          <p class="summary">I modeled annual customer spending and inspected residuals to see where predictions missed observed values.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/ecommerce-linear-regression">View repository</a>
+        </article>
+        <article class="archive-entry" id="ads">
+          <p class="kind">GitHub project · Classification</p>
+          <h3>Ad-click prediction</h3>
+          <p class="summary">I used logistic regression for the binary task of predicting whether an advertisement receives a click.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/ad-click-logistic-regression">View repository</a>
+        </article>
+        <article class="archive-entry" id="diabetes">
+          <p class="kind">GitHub project · Classification</p>
+          <h3>Diabetes classification with nearest neighbors</h3>
+          <p class="summary">I explored feature scaling and the choice of neighbor count for a k-nearest-neighbors classifier on a labeled diabetes dataset.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/diabetes-knn-classification">View repository</a>
+        </article>
+        <article class="archive-entry" id="universities">
+          <p class="kind">GitHub project · Unsupervised learning</p>
+          <h3>University clustering</h3>
+          <p class="summary">I explored college data using k-means clustering and principal component analysis.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/university-kmeans-clustering">View repository</a>
+        </article>
+        <article class="archive-entry" id="linear">
+          <p class="kind">GitHub learning notebook</p>
+          <h3>Single-variable linear regression</h3>
+          <p class="summary">I fitted a regression line using one input variable and used it to make predictions on additional examples.</p>
+          <a class="work-detail" href="https://github.com/SouravDey1/ML_Learning">View repository</a>
+        </article>
+      </section>
+      <section class="archive-group" id="experience" aria-labelledby="subject-experience">
+        <h2 id="subject-experience">Training &amp; activities</h2>
+        <article class="archive-entry" id="caab">
+          <p class="kind">Industrial training · CAAB</p>
+          <h3>Airport communication, navigation and surveillance</h3>
+          <p class="summary">During a five-day attachment at Hazrat Shahjalal International Airport, I studied radar, VOR, instrument landing systems and the use of redundancy in airport operations.</p>
+        </article>
+        <article class="archive-entry" id="austpic">
+          <p class="kind">Student leadership</p>
+          <h3>AUST Programming and Informatics Club</h3>
+          <p class="summary">I serve as vice president after previously leading public relations and social media. My work includes coordinating outreach and communicating technical events.</p>
+        </article>
+        <article class="archive-entry" id="ieee">
+          <p class="kind">General member · April–August 2024</p>
+          <h3>IEEE AUST Student Branch</h3>
+          <p class="summary">I was a general member of the student branch at Ahsanullah University of Science and Technology.</p>
+        </article>
+      </section>
+    </div>
+  </div>
+</main>
+<footer><div class="container footer-inner"><div><span class="sig">sd<span>.</span></span> Sourav Dey <span class="minor">© 2026</span></div><div><a href="../assets/credits.txt">Image credits</a><a href="#top">Back to top</a></div></div></footer></body></html>
